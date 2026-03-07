@@ -89,10 +89,46 @@ namespace Lab_act1
 
         private void button1_Click(object sender, EventArgs e)
         {
+            try
+            {
+                double basicRate;
+                double basicHours;
+                double honorarium;
+                double otherIncome;
 
+                double.TryParse(txtBasicRate.Text, out basicRate);
+                double.TryParse(txtBasicHours.Text, out basicHours);
+                double.TryParse(txtHonorariumTotal.Text, out honorarium);
+                double.TryParse(txtOtherTotal.Text, out otherIncome);
+
+                double basicTotal = basicRate * basicHours;
+                txtBasicTotal.Text = basicTotal.ToString("N2");
+
+                double grossIncome = basicTotal + honorarium + otherIncome;
+                txtGrossIncome.Text = grossIncome.ToString("N2");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error calculating values: " + ex.Message);
+            }
         }
 
         private void textBox10_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtBasicRate_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox5_TextChanged(object sender, EventArgs e)
         {
 
         }

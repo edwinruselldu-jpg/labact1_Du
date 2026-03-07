@@ -71,15 +71,15 @@
             label39 = new Label();
             textBox1 = new TextBox();
             textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            textBox4 = new TextBox();
-            textBox5 = new TextBox();
+            txtBasicRate = new TextBox();
+            txtBasicHours = new TextBox();
+            txtBasicTotal = new TextBox();
             textBox6 = new TextBox();
             textBox7 = new TextBox();
-            textBox8 = new TextBox();
+            txtHonorariumTotal = new TextBox();
             textBox9 = new TextBox();
             textBox10 = new TextBox();
-            textBox11 = new TextBox();
+            txtOtherTotal = new TextBox();
             textBox12 = new TextBox();
             textBox13 = new TextBox();
             textBox14 = new TextBox();
@@ -101,7 +101,7 @@
             textBox30 = new TextBox();
             label40 = new Label();
             textBox31 = new TextBox();
-            button1 = new Button();
+            txtGrossIncome = new Button();
             button2 = new Button();
             button3 = new Button();
             button4 = new Button();
@@ -290,7 +290,7 @@
             label18.AutoSize = true;
             label18.Location = new Point(25, 647);
             label18.Name = "label18";
-            label18.Size = new Size(81, 15);
+            label18.Size = new Size(80, 15);
             label18.TabIndex = 19;
             label18.Text = "NET INCOME:";
             label18.Click += label18_Click;
@@ -504,26 +504,28 @@
             textBox2.Size = new Size(203, 23);
             textBox2.TabIndex = 42;
             // 
-            // textBox3
+            // txtBasicRate
             // 
-            textBox3.Location = new Point(164, 249);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(203, 23);
-            textBox3.TabIndex = 43;
+            txtBasicRate.Location = new Point(164, 249);
+            txtBasicRate.Name = "txtBasicRate";
+            txtBasicRate.Size = new Size(203, 23);
+            txtBasicRate.TabIndex = 43;
+            txtBasicRate.TextChanged += txtBasicRate_TextChanged;
             // 
-            // textBox4
+            // txtBasicHours
             // 
-            textBox4.Location = new Point(164, 282);
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(203, 23);
-            textBox4.TabIndex = 44;
+            txtBasicHours.Location = new Point(164, 282);
+            txtBasicHours.Name = "txtBasicHours";
+            txtBasicHours.Size = new Size(203, 23);
+            txtBasicHours.TabIndex = 44;
             // 
-            // textBox5
+            // txtBasicTotal
             // 
-            textBox5.Location = new Point(164, 315);
-            textBox5.Name = "textBox5";
-            textBox5.Size = new Size(203, 23);
-            textBox5.TabIndex = 45;
+            txtBasicTotal.Location = new Point(164, 315);
+            txtBasicTotal.Name = "txtBasicTotal";
+            txtBasicTotal.Size = new Size(203, 23);
+            txtBasicTotal.TabIndex = 45;
+            txtBasicTotal.TextChanged += textBox5_TextChanged;
             // 
             // textBox6
             // 
@@ -539,12 +541,12 @@
             textBox7.Size = new Size(203, 23);
             textBox7.TabIndex = 47;
             // 
-            // textBox8
+            // txtHonorariumTotal
             // 
-            textBox8.Location = new Point(164, 429);
-            textBox8.Name = "textBox8";
-            textBox8.Size = new Size(203, 23);
-            textBox8.TabIndex = 48;
+            txtHonorariumTotal.Location = new Point(164, 429);
+            txtHonorariumTotal.Name = "txtHonorariumTotal";
+            txtHonorariumTotal.Size = new Size(203, 23);
+            txtHonorariumTotal.TabIndex = 48;
             // 
             // textBox9
             // 
@@ -561,13 +563,13 @@
             textBox10.TabIndex = 50;
             textBox10.TextChanged += textBox10_TextChanged;
             // 
-            // textBox11
+            // txtOtherTotal
             // 
-            textBox11.Location = new Point(164, 557);
-            textBox11.Name = "textBox11";
-            textBox11.Size = new Size(203, 23);
-            textBox11.TabIndex = 51;
-            textBox11.TextChanged += textBox11_TextChanged;
+            txtOtherTotal.Location = new Point(164, 557);
+            txtOtherTotal.Name = "txtOtherTotal";
+            txtOtherTotal.Size = new Size(203, 23);
+            txtOtherTotal.TabIndex = 51;
+            txtOtherTotal.TextChanged += textBox11_TextChanged;
             // 
             // textBox12
             // 
@@ -707,7 +709,7 @@
             label40.AutoSize = true;
             label40.Location = new Point(225, 711);
             label40.Name = "label40";
-            label40.Size = new Size(99, 15);
+            label40.Size = new Size(98, 15);
             label40.TabIndex = 71;
             label40.Text = "Total Deductions:";
             // 
@@ -718,15 +720,15 @@
             textBox31.Size = new Size(203, 23);
             textBox31.TabIndex = 72;
             // 
-            // button1
+            // txtGrossIncome
             // 
-            button1.Location = new Point(224, 753);
-            button1.Name = "button1";
-            button1.Size = new Size(109, 22);
-            button1.TabIndex = 73;
-            button1.Text = "GROSS INCOME";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
+            txtGrossIncome.Location = new Point(224, 753);
+            txtGrossIncome.Name = "txtGrossIncome";
+            txtGrossIncome.Size = new Size(109, 22);
+            txtGrossIncome.TabIndex = 73;
+            txtGrossIncome.Text = "GROSS INCOME";
+            txtGrossIncome.UseVisualStyleBackColor = true;
+            txtGrossIncome.Click += button1_Click;
             // 
             // button2
             // 
@@ -736,6 +738,7 @@
             button2.TabIndex = 74;
             button2.Text = "NET INCOME";
             button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
             // 
             // button3
             // 
@@ -775,7 +778,7 @@
             Controls.Add(button4);
             Controls.Add(button3);
             Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(txtGrossIncome);
             Controls.Add(textBox31);
             Controls.Add(label40);
             Controls.Add(textBox30);
@@ -797,15 +800,15 @@
             Controls.Add(textBox14);
             Controls.Add(textBox13);
             Controls.Add(textBox12);
-            Controls.Add(textBox11);
+            Controls.Add(txtOtherTotal);
             Controls.Add(textBox10);
             Controls.Add(textBox9);
-            Controls.Add(textBox8);
+            Controls.Add(txtHonorariumTotal);
             Controls.Add(textBox7);
             Controls.Add(textBox6);
-            Controls.Add(textBox5);
-            Controls.Add(textBox4);
-            Controls.Add(textBox3);
+            Controls.Add(txtBasicTotal);
+            Controls.Add(txtBasicHours);
+            Controls.Add(txtBasicRate);
             Controls.Add(textBox2);
             Controls.Add(textBox1);
             Controls.Add(label39);
@@ -899,15 +902,15 @@
         private Label label39;
         private TextBox textBox1;
         private TextBox textBox2;
-        private TextBox textBox3;
-        private TextBox textBox4;
-        private TextBox textBox5;
+        private TextBox txtBasicRate;
+        private TextBox txtBasicHours;
+        private TextBox txtBasicTotal;
         private TextBox textBox6;
         private TextBox textBox7;
-        private TextBox textBox8;
+        private TextBox txtHonorariumTotal;
         private TextBox textBox9;
         private TextBox textBox10;
-        private TextBox textBox11;
+        private TextBox txtOtherTotal;
         private TextBox textBox12;
         private TextBox textBox13;
         private TextBox textBox14;
@@ -929,7 +932,7 @@
         private TextBox textBox30;
         private Label label40;
         private TextBox textBox31;
-        private Button button1;
+        private Button txtGrossIncome;
         private Button button2;
         private Button button3;
         private Button button4;
