@@ -90,19 +90,19 @@
             textBox19 = new TextBox();
             textBox20 = new TextBox();
             textBox21 = new TextBox();
-            textBox22 = new TextBox();
-            textBox23 = new TextBox();
-            textBox24 = new TextBox();
-            textBox25 = new TextBox();
-            textBox26 = new TextBox();
-            textBox27 = new TextBox();
-            textBox28 = new TextBox();
-            textBox29 = new TextBox();
-            textBox30 = new TextBox();
+            txtSSS = new TextBox();
+            txtPhilHealth = new TextBox();
+            txtTax = new TextBox();
+            txtSSSLoan = new TextBox();
+            txtPagibigLoan = new TextBox();
+            txtFacultyDeposit = new TextBox();
+            txtFacultyLoan = new TextBox();
+            txtSalaryLoan = new TextBox();
+            txtOtherLoan = new TextBox();
             label40 = new Label();
-            textBox31 = new TextBox();
+            txtTotalDeductions = new TextBox();
             txtGrossIncome = new Button();
-            button2 = new Button();
+            txtNetIncome = new Button();
             button3 = new Button();
             button4 = new Button();
             button5 = new Button();
@@ -641,68 +641,68 @@
             textBox21.Size = new Size(203, 23);
             textBox21.TabIndex = 61;
             // 
-            // textBox22
+            // txtSSS
             // 
-            textBox22.Location = new Point(602, 363);
-            textBox22.Name = "textBox22";
-            textBox22.Size = new Size(203, 23);
-            textBox22.TabIndex = 62;
+            txtSSS.Location = new Point(602, 363);
+            txtSSS.Name = "txtSSS";
+            txtSSS.Size = new Size(203, 23);
+            txtSSS.TabIndex = 62;
             // 
-            // textBox23
+            // txtPhilHealth
             // 
-            textBox23.Location = new Point(602, 399);
-            textBox23.Name = "textBox23";
-            textBox23.Size = new Size(203, 23);
-            textBox23.TabIndex = 63;
+            txtPhilHealth.Location = new Point(602, 399);
+            txtPhilHealth.Name = "txtPhilHealth";
+            txtPhilHealth.Size = new Size(203, 23);
+            txtPhilHealth.TabIndex = 63;
             // 
-            // textBox24
+            // txtTax
             // 
-            textBox24.Location = new Point(602, 430);
-            textBox24.Name = "textBox24";
-            textBox24.Size = new Size(203, 23);
-            textBox24.TabIndex = 64;
+            txtTax.Location = new Point(602, 430);
+            txtTax.Name = "txtTax";
+            txtTax.Size = new Size(203, 23);
+            txtTax.TabIndex = 64;
             // 
-            // textBox25
+            // txtSSSLoan
             // 
-            textBox25.Location = new Point(602, 477);
-            textBox25.Name = "textBox25";
-            textBox25.Size = new Size(203, 23);
-            textBox25.TabIndex = 65;
+            txtSSSLoan.Location = new Point(602, 477);
+            txtSSSLoan.Name = "txtSSSLoan";
+            txtSSSLoan.Size = new Size(203, 23);
+            txtSSSLoan.TabIndex = 65;
             // 
-            // textBox26
+            // txtPagibigLoan
             // 
-            textBox26.Location = new Point(602, 506);
-            textBox26.Name = "textBox26";
-            textBox26.Size = new Size(203, 23);
-            textBox26.TabIndex = 66;
+            txtPagibigLoan.Location = new Point(602, 506);
+            txtPagibigLoan.Name = "txtPagibigLoan";
+            txtPagibigLoan.Size = new Size(203, 23);
+            txtPagibigLoan.TabIndex = 66;
             // 
-            // textBox27
+            // txtFacultyDeposit
             // 
-            textBox27.Location = new Point(602, 535);
-            textBox27.Name = "textBox27";
-            textBox27.Size = new Size(203, 23);
-            textBox27.TabIndex = 67;
+            txtFacultyDeposit.Location = new Point(602, 535);
+            txtFacultyDeposit.Name = "txtFacultyDeposit";
+            txtFacultyDeposit.Size = new Size(203, 23);
+            txtFacultyDeposit.TabIndex = 67;
             // 
-            // textBox28
+            // txtFacultyLoan
             // 
-            textBox28.Location = new Point(602, 564);
-            textBox28.Name = "textBox28";
-            textBox28.Size = new Size(203, 23);
-            textBox28.TabIndex = 68;
+            txtFacultyLoan.Location = new Point(602, 564);
+            txtFacultyLoan.Name = "txtFacultyLoan";
+            txtFacultyLoan.Size = new Size(203, 23);
+            txtFacultyLoan.TabIndex = 68;
             // 
-            // textBox29
+            // txtSalaryLoan
             // 
-            textBox29.Location = new Point(602, 593);
-            textBox29.Name = "textBox29";
-            textBox29.Size = new Size(203, 23);
-            textBox29.TabIndex = 69;
+            txtSalaryLoan.Location = new Point(602, 593);
+            txtSalaryLoan.Name = "txtSalaryLoan";
+            txtSalaryLoan.Size = new Size(203, 23);
+            txtSalaryLoan.TabIndex = 69;
             // 
-            // textBox30
+            // txtOtherLoan
             // 
-            textBox30.Location = new Point(602, 622);
-            textBox30.Name = "textBox30";
-            textBox30.Size = new Size(203, 23);
-            textBox30.TabIndex = 70;
+            txtOtherLoan.Location = new Point(602, 622);
+            txtOtherLoan.Name = "txtOtherLoan";
+            txtOtherLoan.Size = new Size(203, 23);
+            txtOtherLoan.TabIndex = 70;
             // 
             // label40
             // 
@@ -713,12 +713,12 @@
             label40.TabIndex = 71;
             label40.Text = "Total Deductions:";
             // 
-            // textBox31
+            // txtTotalDeductions
             // 
-            textBox31.Location = new Point(367, 711);
-            textBox31.Name = "textBox31";
-            textBox31.Size = new Size(203, 23);
-            textBox31.TabIndex = 72;
+            txtTotalDeductions.Location = new Point(367, 711);
+            txtTotalDeductions.Name = "txtTotalDeductions";
+            txtTotalDeductions.Size = new Size(203, 23);
+            txtTotalDeductions.TabIndex = 72;
             // 
             // txtGrossIncome
             // 
@@ -730,15 +730,15 @@
             txtGrossIncome.UseVisualStyleBackColor = true;
             txtGrossIncome.Click += button1_Click;
             // 
-            // button2
+            // txtNetIncome
             // 
-            button2.Location = new Point(339, 753);
-            button2.Name = "button2";
-            button2.Size = new Size(100, 22);
-            button2.TabIndex = 74;
-            button2.Text = "NET INCOME";
-            button2.UseVisualStyleBackColor = true;
-            button2.Click += button2_Click;
+            txtNetIncome.Location = new Point(339, 753);
+            txtNetIncome.Name = "txtNetIncome";
+            txtNetIncome.Size = new Size(100, 22);
+            txtNetIncome.TabIndex = 74;
+            txtNetIncome.Text = "NET INCOME";
+            txtNetIncome.UseVisualStyleBackColor = true;
+            txtNetIncome.Click += button2_Click;
             // 
             // button3
             // 
@@ -758,6 +758,7 @@
             button4.TabIndex = 76;
             button4.Text = "UPDATE ";
             button4.UseVisualStyleBackColor = true;
+            button4.Click += button4_Click;
             // 
             // button5
             // 
@@ -767,6 +768,7 @@
             button5.TabIndex = 77;
             button5.Text = "NEW";
             button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
             // 
             // Form1
             // 
@@ -777,19 +779,19 @@
             Controls.Add(button5);
             Controls.Add(button4);
             Controls.Add(button3);
-            Controls.Add(button2);
+            Controls.Add(txtNetIncome);
             Controls.Add(txtGrossIncome);
-            Controls.Add(textBox31);
+            Controls.Add(txtTotalDeductions);
             Controls.Add(label40);
-            Controls.Add(textBox30);
-            Controls.Add(textBox29);
-            Controls.Add(textBox28);
-            Controls.Add(textBox27);
-            Controls.Add(textBox26);
-            Controls.Add(textBox25);
-            Controls.Add(textBox24);
-            Controls.Add(textBox23);
-            Controls.Add(textBox22);
+            Controls.Add(txtOtherLoan);
+            Controls.Add(txtSalaryLoan);
+            Controls.Add(txtFacultyLoan);
+            Controls.Add(txtFacultyDeposit);
+            Controls.Add(txtPagibigLoan);
+            Controls.Add(txtSSSLoan);
+            Controls.Add(txtTax);
+            Controls.Add(txtPhilHealth);
+            Controls.Add(txtSSS);
             Controls.Add(textBox21);
             Controls.Add(textBox20);
             Controls.Add(textBox19);
@@ -921,19 +923,19 @@
         private TextBox textBox19;
         private TextBox textBox20;
         private TextBox textBox21;
-        private TextBox textBox22;
-        private TextBox textBox23;
-        private TextBox textBox24;
-        private TextBox textBox25;
-        private TextBox textBox26;
-        private TextBox textBox27;
-        private TextBox textBox28;
-        private TextBox textBox29;
-        private TextBox textBox30;
+        private TextBox txtSSS;
+        private TextBox txtPhilHealth;
+        private TextBox txtTax;
+        private TextBox txtSSSLoan;
+        private TextBox txtPagibigLoan;
+        private TextBox txtFacultyDeposit;
+        private TextBox txtFacultyLoan;
+        private TextBox txtSalaryLoan;
+        private TextBox txtOtherLoan;
         private Label label40;
-        private TextBox textBox31;
+        private TextBox txtTotalDeductions;
         private Button txtGrossIncome;
-        private Button button2;
+        private Button txtNetIncome;
         private Button button3;
         private Button button4;
         private Button button5;
